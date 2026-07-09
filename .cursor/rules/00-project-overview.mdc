@@ -1,0 +1,15 @@
+---
+description: LSW AI System 项目总览（薄适配层，正文见 AGENTS.md）
+alwaysApply: true
+---
+
+本仓库的权威说明在根目录的 `AGENTS.md`，请先读那份文件，本规则文件不
+重复正文。
+
+要点：
+- 这是一个 monorepo：`apps/`（产品）、`packages/`（共享代码）、
+  `knowledge/prompts/agents/skills/mcp/workflows`（内容与 AI 能力，
+  工具无关的纯文本资产）。
+- 新增架构性改动前，先看 `docs/architecture/` 下是否已有相关 ADR；
+  重大目录/设计变更需要新增一份 ADR。
+- 当前处于 Phase 1：仅目录结构与 monorepo 骨架，不包含业务代码。
